@@ -1,11 +1,24 @@
 <h1 align="center">👋 Hi, I'm Houzayfa Zakieh</h1>
 
+<p align="center">
+  <strong>Software Engineer • Computer Engineering Student at University of Aleppo • Frontend Web Developer & UI Designer</strong>
+</p>
+
+<p align="center">
+  <a href="https://zakieh.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-zakieh.dev-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio zakieh.dev" />
+  </a>
+  <a href="https://www.linkedin.com/in/houzayfa-zakieh-%D8%AD%D8%B0%D9%8A%D9%81%D8%A9-%D8%B2%D9%83%D9%8A%D9%87" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Houzayfa%20Zakieh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
 ---
 
 ## 🏆 GitHub Activity Ranking
 - 🇸🇾 **Syria Ranking:**
   <p align="left">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=7AA2F7&width=435&lines=%F0%9F%87%B8%F0%9F%87%B6+Top+Active+Developer+in+Syria;Building+Modern+Web+Apps" alt="Syria Ranking Typist" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=7AA2F7&width=480&lines=%F0%9F%87%B8%F0%9F%87%B6+One+of+the+Top+Active+Developers+in+Syria;Building+Modern+Next.js+%26+React+Web+Apps" alt="Syria Ranking Typist" />
   </p>
 - 📊 **Live Activity Summary:**
   <p align="center">
@@ -15,10 +28,10 @@
 ---
 
 ## 👨‍💻 About Me
-- 🚀 Passionate about building modern, fast, and responsive web applications  
-- 🎓 Constantly improving my skills and exploring new technologies  
-- 🧠 Love solving algorithmic problems & contributing to open‑source  
-- 💡 Always learning, always building  
+- 🌐 Explore my featured projects, case studies, and work at **[zakieh.dev](https://zakieh.dev)**
+- 🚀 Passionate about building modern, fast, and scalable web applications with **Next.js, React, TypeScript, and Tailwind CSS**
+- 🎓 Computer Engineering student at **University of Aleppo** & Frontend Web Developer
+- 🧠 Love clean architecture, solving algorithmic problems, and crafting smooth user interfaces
 
 ---
 
@@ -26,19 +39,20 @@
 
 ### 🚀 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,vite,tailwind,bootstrap,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,vite,tailwind,bootstrap,js,html,css" alt="Frontend Tech Stack" />
 </p>
 
 ### 🧩 Backend & Logic
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,cpp" />
+  <img src="https://skillicons.dev/icons?i=nodejs,cpp" alt="Backend Tech Stack" />
 </p>
 
 ### 🛠️ Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,notion" />
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,notion,figma" alt="Tools" />
   <img src="https://cdn.simpleicons.org/cursor/FFFFFF" width="48" height="48" alt="Cursor" />
 </p>
+
 ---
 
 ## 📈 GitHub Stats
@@ -52,6 +66,10 @@
 ## 📬 Connect With Me
 
 <p>
+  <a href="https://zakieh.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Website-zakieh.dev-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white" height="40" alt="Portfolio Website" />
+  </a>
+
   <a href="https://www.linkedin.com/in/houzayfa-zakieh-%D8%AD%D8%B0%D9%8A%D9%81%D8%A9-%D8%B2%D9%83%D9%8A%D9%87" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
   </a>
